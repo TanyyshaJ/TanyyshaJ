@@ -86,8 +86,6 @@ My interests are in making AI systems trustworthy: agent reliability, observabil
 [<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" />](https://www.atlassian.com/software/jira)
 <img width="2">
 [<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" alt="Notion" />](https://www.notion.so/)
-<img width="2">
-[<img height="40" src="https://cdn.simpleicons.org/tableau" alt="Tableau" />](https://www.tableau.com/)
 
 ## 📮 Let's Connect
 
