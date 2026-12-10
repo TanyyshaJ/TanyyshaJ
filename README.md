@@ -1,36 +1,98 @@
-### Hi, I'm Tanisha 👋
+<img style="width:100%;height:3px;" src="https://github.com/NuroDev/NuroDev/blob/6f0d0a8cff5c44aea2d4f24d949f692ee54002de/bar.gif" />
 
-I build AI products end to end: the agents and retrieval pipelines, the evaluation that says whether they work, and the product decisions around them. Computer Engineering (AI/ML Honours) from PICT, two product management internships, and I founded the Stride Tribe run club.
+<div align="center">
 
-**Open to Software Engineering, AI/ML Engineering and Product roles.** [LinkedIn](https://www.linkedin.com/in/tanisha-10-jain) · tanisha109@gmail.com
+## Hey, I'm Tanisha 👋🏼
 
-### What I've built
+</div>
 
-| Project | What it is | Proof |
-|---|---|---|
-| [**OAuth Atlas**](https://github.com/TanyyshaJ/oauth-atlas) | OAuth setup and approval guides for 100 apps (8 hand-verified, the rest written on demand by a Claude research agent), with an auditor that drops citations the agent never actually retrieved. | [Live demo](https://oauth-atlas-ten.vercel.app) · [Product write-up](https://github.com/TanyyshaJ/oauth-atlas/blob/main/docs/PRODUCT.md) |
-| [**PM Research Tool**](https://github.com/TanyyshaJ/pm-reseaarch-tool) | Multi-tenant app where a lead agent plans market research, parallel sub-agents run it, and each run has a hard cost ceiling. FastAPI, Next.js, Postgres row-level security. | Estimated \$1.10–\$7.50 per report, capped per run |
-| [**Fieldnotes**](https://github.com/TanyyshaJ/pm-research) | Research workspace for PMs. An insight is only published when its quote matches a saved source and a separate reviewer agent approves it. | [Live demo](https://fieldnotes-pm-workspace.bizverto-tech.chatgpt.site) |
-| [**Medical LLaMA 3**](https://github.com/TanyyshaJ/LlaMA3-chatdoc) | QLoRA fine-tune of LLaMA 3 8B on patient–doctor conversations, evaluated against the base model on held-out questions. | Perplexity on doctor answers 29.5 → 8.7 |
-| [**Murder Mystery Run**](https://github.com/TanyyshaJ/Murder-Mystery-Run) | Real-time race-day game: teams unlock case chapters lap by lap, with server-side locking so nothing leaks early. | Used live by ~100 runners |
-| [**Hybrid Search RAG**](https://github.com/TanyyshaJ/Hybrid-Search-RAG-using-RRF) | BM25 keyword search + dense vectors, fused with Reciprocal Rank Fusion on Pinecone. | |
-| [**Quality Gate Env**](https://github.com/TanyyshaJ/quality-gate-env) | An OpenEnv RL environment where an agent decides how to review AI outputs on a limited verification budget. Dockerised FastAPI. | |
+My name is Tanisha Jain (aka `TanyyshaJ`), a Computer Engineering graduate (AI/ML Honours, PICT '26) who builds AI products end to end: part engineer, part product manager. I currently work in Data Strategy & Innovation at **Barclays**.
 
-### Experience
+> [LinkedIn](https://www.linkedin.com/in/tanisha-10-jain)
+> | [_tanisha109@gmail.com_](mailto:tanisha109@gmail.com)
+> | Open to SWE, AI/ML and Product roles
 
-- **Barclays** · Data Strategy & Innovation (Aug 2026 – now)
-- **Zomind** · Technical Product Management Intern: AI test-management platform, discovery and GTM
-- **Engineer's Cradle** · Product Management Intern
-- **Quoppo Ventures** · AI/ML Intern: model benchmarking, voice cloning, edge deployment on Jetson Nano
-- **ATX Labs** · AI/ML Intern: GraphRAG on Neo4j, natural-language-to-Cypher
+## 🙋🏻‍♀️ About Me
 
-### Now
+Most of my engineering work is in **applied AI**: LLM agents and tool use, retrieval systems (**RAG**, **GraphRAG** on Neo4j), fine-tuning with **LoRA**, and evaluating whether a model actually got better. I build the full stack around it too, usually with **FastAPI**, **Next.js** and **Postgres**.
 
-- Building **Agent Flight Recorder**: local-first tracing and replay for AI agent runs ("DevTools for agents")
-- Writing about products and startups on [LinkedIn](https://www.linkedin.com/in/tanisha-10-jain): a 7-part *If I Were to Build an XYZ Brand* series and business teardowns
+I've also done two **product management** internships, so I care as much about *what* to build as *how*: user discovery, prioritisation, metrics and go-to-market.
 
-### Tools I use
+My interests are in making AI systems trustworthy: agent reliability, observability, evaluation, and grounding every claim in a real source. Outside work I write startup and brand teardowns, and I founded the **Stride Tribe** run club, where I organise runs and themed community events.
 
-[![Skills](https://skillicons.dev/icons?i=python,ts,nextjs,react,fastapi,postgres,redis,docker,pytorch,git,vercel&perline=11)](https://skillicons.dev)
+## 🕵️‍♀️ Current
 
-LLM agents and tool use · RAG / GraphRAG · LoRA fine-tuning · evals · Neo4j · LangChain
+- Working on data and analytics at Barclays
+- Going deep on agents and LLM engineering, plus product management, a little every day
+- Writing business teardowns on [LinkedIn](https://www.linkedin.com/in/tanisha-10-jain)
+- Training for the Tata Mumbai Marathon with Stride Tribe 🏃🏻‍♀️
+
+## 🔧 Languages, Frameworks and Tools
+
+**Languages**
+
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />](https://www.python.org)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" />](https://www.typescriptlang.org/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" />](https://isocpp.org/)
+
+**AI / ML**
+
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" />](https://pytorch.org/)
+<img width="2">
+[<img height="40" src="https://cdn.simpleicons.org/huggingface" alt="Hugging Face" />](https://huggingface.co/)
+<img width="2">
+[<img height="40" src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="LangChain" />](https://www.langchain.com/)
+<img width="2">
+[<img height="40" src="https://cdn.simpleicons.org/anthropic/191919" alt="Anthropic" />](https://www.anthropic.com/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" />](https://jupyter.org/)
+
+**Frameworks and Libraries**
+
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" />](https://fastapi.tiangolo.com/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" />](https://nextjs.org/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />](https://react.dev)
+<img width="2">
+[<img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" />](https://tailwindcss.com/)
+
+**Databases and Tools**
+
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" />](https://www.postgresql.org/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-original.svg" alt="Neo4j" />](https://neo4j.com/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="Redis" />](https://redis.io/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" alt="SQLite" />](https://www.sqlite.org/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" />](https://www.docker.com/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" />](https://git-scm.com)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" />](https://github.com)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="Vercel" />](https://vercel.com)
+
+**Product and Design**
+
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" />](https://www.figma.com/)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="Jira" />](https://www.atlassian.com/software/jira)
+<img width="2">
+[<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg" alt="Notion" />](https://www.notion.so/)
+<img width="2">
+[<img height="40" src="https://cdn.simpleicons.org/tableau" alt="Tableau" />](https://www.tableau.com/)
+
+## 📮 Let's Connect
+
+<a href="https://www.linkedin.com/in/tanisha-10-jain"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="45" alt="LinkedIn"></a>
+<img width="4">
+<a href="mailto:tanisha109@gmail.com"><img src="https://cdn.simpleicons.org/gmail" height="45" alt="Email"></a>
+<img width="4">
+<a href="https://github.com/TanyyshaJ"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="45" alt="GitHub"></a>
